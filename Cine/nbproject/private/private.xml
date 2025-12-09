@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group name="Programacion_2">
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/app/Cine.java</file>
+        </group>
+        <group>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/app/Cine.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/controlador/ButacaController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/controlador/ConfirmacionController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/controlador/LoginController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/controlador/SalaController.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/modelo/Butaca.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/modelo/Cliente.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/modelo/DatosCine.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/modelo/Entrada.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/modelo/Sala.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/persistencia/PersistenciaDatos.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/vista/ButacaView.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/vista/ConfirmacionView.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/vista/LoginView.java</file>
+            <file>file:/C:/Users/User/Documents/NetBeansProjects/Programacion_2/Practica_recuperatorio_4/Cine/src/cine/vista/SalaView.java</file>
+        </group>
+    </open-files>
+</project-private>
