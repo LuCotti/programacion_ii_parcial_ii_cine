@@ -7,6 +7,7 @@ import cine.modelo.Entrada;
 import cine.modelo.Sala;
 import cine.persistencia.PersistenciaDatos;
 import cine.vista.ButacaView;
+import cine.vista.ConfirmacionView;
 import cine.vista.LoginView;
 import cine.vista.SalaView;
 import javafx.scene.Scene;
@@ -40,8 +41,18 @@ public class ConfirmacionController {
         stage.setScene(new Scene(vista));
     }
     
+    public static void solicitarCierre(Stage stage, DatosCine datos, Scene escenaAnterior, String tituloAnterior) {
+        ConfirmacionView vista = new ConfirmacionView(stage, datos, escenaAnterior, tituloAnterior);
+        stage.setScene(new Scene(vista));
+    }
+    
     public static void cerrarPrograma(Stage stage, DatosCine datos) {
         PersistenciaDatos.guardar(datos);
         stage.close();
+    }
+    
+    public static void volverAAnterior(Stage stage, Scene escenaAnterior, String tituloAnterior) {
+        stage.setTitle(tituloAnterior);
+        stage.setScene(escenaAnterior);
     }
 }

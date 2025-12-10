@@ -3,7 +3,6 @@ package cine.controlador;
 import cine.modelo.Cliente;
 import cine.modelo.DatosCine;
 import cine.persistencia.PersistenciaDatos;
-import cine.vista.ConfirmacionView;
 import cine.vista.SalaView;
 import javafx.scene.Scene;
 import javafx.scene.control.Alert;
@@ -39,10 +38,5 @@ public class LoginController {
             alerta.setTitle("Error al registrar");
             alerta.showAndWait();
         }
-    }
-    
-    public static void salir(Stage stage, DatosCine datos) {
-        ConfirmacionView vista = new ConfirmacionView(stage, datos);
-        stage.setScene(new Scene(vista));
     }
 }

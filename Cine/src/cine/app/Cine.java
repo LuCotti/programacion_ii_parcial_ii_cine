@@ -1,6 +1,6 @@
 package cine.app;
 
-import cine.controlador.LoginController;
+import cine.controlador.ConfirmacionController;
 import cine.modelo.DatosCine;
 import cine.persistencia.PersistenciaDatos;
 import cine.vista.LoginView;
@@ -18,13 +18,13 @@ public class Cine extends Application {
     public void start(Stage primaryStage) throws Exception {
         datos = PersistenciaDatos.cargar();
         
-        LoginView login = new LoginView(primaryStage, datos);
-        primaryStage.setScene(new Scene(login));
+        LoginView vista = new LoginView(primaryStage, datos);
+        primaryStage.setScene(new Scene(vista));
         
         primaryStage.setOnCloseRequest(e -> {
             e.consume(); // Evito que el programa se cierre automáticamente
             PersistenciaDatos.guardar(datos);
-            LoginController.salir(primaryStage, datos);
+            ConfirmacionController.solicitarCierre(primaryStage, datos, primaryStage.getScene(), primaryStage.getTitle());
         });
         primaryStage.show();
     }

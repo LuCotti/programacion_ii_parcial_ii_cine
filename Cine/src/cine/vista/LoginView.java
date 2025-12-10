@@ -1,5 +1,6 @@
 package cine.vista;
 
+import cine.controlador.ConfirmacionController;
 import cine.controlador.LoginController;
 import cine.modelo.Cliente;
 import cine.modelo.DatosCine;
@@ -46,7 +47,7 @@ public class LoginView extends VBox {
         });
         
         btnSalir.setOnAction(e -> {
-            LoginController.salir(stage, datos);
+            ConfirmacionController.solicitarCierre(stage, datos, stage.getScene(), stage.getTitle());
         });
         
         getChildren().addAll(lblNombre, campoNombre, lblEmail, campoEmail, lblContrasenia, campoContrasenia, btnIngresar, btnRegistrarse, btnSalir, mensaje);
