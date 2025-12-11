@@ -35,19 +35,21 @@ public class SalaView extends VBox {
         
         Button btnResumen = new Button("Ver resumen de entradas compradas");
         Button btnSalir = new Button("Salir");
+        VBox contenedorResumen = new VBox();
+        contenedorResumen.setSpacing(20);
+        
         btnResumen.setOnAction(e -> {
+            contenedorResumen.getChildren().clear();
             List<Entrada> entradas = SalaController.obtenerResumen(datos, cliente);
-            for (Entrada entrada : datos.getEntradas()) {
-                if (cliente.getNombre().equals(entrada.getCliente())) {
-                    Label lblResumen = new Label();
-                    lblResumen.setText(entrada.toString());
-                    getChildren().addAll(lblResumen);
-                }
+            for (Entrada entrada : entradas) {
+                Label lblResumen = new Label();
+                lblResumen.setText(entrada.toString());
+                contenedorResumen.getChildren().addAll(lblResumen);
             }
             if (entradas.isEmpty()) {
                 Label lblResumen = new Label();
                 lblResumen.setText("Usted no ha comprado entradas aún.");
-                getChildren().addAll(lblResumen);
+                contenedorResumen.getChildren().addAll(lblResumen);
             }
         });
         
@@ -55,6 +57,6 @@ public class SalaView extends VBox {
             SalaController.cerrarSesion(stage, datos, cliente);
         });
         
-        getChildren().addAll(btnResumen, btnSalir);
+        getChildren().addAll(btnResumen, btnSalir, contenedorResumen);
     }
 }

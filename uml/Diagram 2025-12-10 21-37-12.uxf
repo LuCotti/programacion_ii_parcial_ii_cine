@@ -1,0 +1,30 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>240</x><y>300</y><w>270</w><h>100</h></coordinates><panel_attributes>Cliente
+--
+-nombre: String
+-contrasenia: String
+--
++validarContrasenia(entrada: String): boolean</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>520</x><y>110</y><w>210</w><h>100</h></coordinates><panel_attributes>DatosCine
+--
+-clientes: HashMap&lt;String, Cliente&gt;
+-salas: List&lt;Sala&gt;
+-entradas: List&lt;Entrada&gt;</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>580</x><y>300</y><w>140</w><h>100</h></coordinates><panel_attributes>Entrada
+--
+-nombreCliente: String
+-sala: Sala
+-butaca: Butaca</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>790</x><y>300</y><w>120</w><h>100</h></coordinates><panel_attributes>Sala
+--
+-numeroSala: int
+-pelicula: String
+-butacas: Butaca[][]</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>630</x><y>470</y><w>130</w><h>100</h></coordinates><panel_attributes>Butaca
+--
+-fila: int
+-columna: int
+-libre: boolean
+--
++reservar(): boolean</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>620</x><y>390</y><w>50</w><h>100</h></coordinates><panel_attributes>lt=&lt;-
+m1=1</panel_attributes><additional_attributes>30;80;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>710</x><y>340</y><w>100</w><h>40</h></coordinates><panel_attributes>lt=&lt;-
+m1=1</panel_attributes><additional_attributes>80;10;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>740</x><y>390</y><w>130</w><h>100</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;-
+m1=0..n</panel_attributes><additional_attributes>110;10;10;80</additional_attributes></element><element><id>Relation</id><coordinates><x>360</x><y>200</y><w>180</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+m1=0..n</panel_attributes><additional_attributes>160;10;10;100</additional_attributes></element><element><id>Relation</id><coordinates><x>720</x><y>200</y><w>150</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+m1=0..n</panel_attributes><additional_attributes>10;10;130;100</additional_attributes></element><element><id>Relation</id><coordinates><x>620</x><y>200</y><w>50</w><h>120</h></coordinates><panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+m1=0..n</panel_attributes><additional_attributes>10;10;10;100</additional_attributes></element></diagram>
