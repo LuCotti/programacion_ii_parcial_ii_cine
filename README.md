@@ -53,7 +53,7 @@ La aplicación cuenta con una interfaz desarrollada con JavaFX que incluye:
 cine/  
 ├─ controlador/ → Lógica de login, compra, navegación  
 ├─ modelo/ → Butaca, Cliente, DatosCine, Entrada, Sala  
-├─ persistencia/ → PersistenciaDatos.java
+├─ persistencia/ → PersistenciaDatos.java  
 └─ vista/ → Ventanas JavaFX (ButacaView, ConfirmacionView, LoginView, SalaView)
 
 ## Ejecución
