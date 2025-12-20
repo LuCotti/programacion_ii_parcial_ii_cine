@@ -38,7 +38,7 @@ La aplicación cuenta con una interfaz desarrollada con JavaFX que incluye:
 
 - Pantalla de login y registro de usuarios
 - Pantalla de selección de sala y película
-- Visualización gráfica de butacas disponibles y ocupadas
+- Visualización gráfica de butacas disponibles y reservadas
 - Confirmación de compra de entradas
 - Resumen de entradas compradas
 
